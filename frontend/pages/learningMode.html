@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning Mode - Signify</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="learning-container" id="learningMode">
+
+  <h1>Learning Mode - Practice Your Alphabets!</h1>
+  <p>Type the letter you see in the GIF to practice.</p>
+
+  <div class="progress-info">
+    <span id="currentLetter">Letter: A</span>
+    <span id="score">Completed: 0 / 26</span>
+    <span id="timer">Time: 0s</span>
+  </div>
+
+  <div class="gif-display" id="gifDisplay">
+    <img id="letterGif" src="" alt="Letter GIF">
+  </div>
+
+  <input type="text" id="letterInput" maxlength="1" placeholder="Type the letter here">
+  <button id="submitLetter">Submit</button>
+
+  <div id="feedback" class="feedback"></div>
+
+  <button id="restartBtn">Restart</button>
+
+</div>
+
+<script src="../modules/learningMode.js"></script>
+</body>
+</html>

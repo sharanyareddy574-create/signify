@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Sign Language Translator</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f2f2f2;
+margin:0;
+}
+
+h2{
+text-align:center;
+margin-top:20px;
+}
+
+.main{
+
+display:flex;
+justify-content:center;
+align-items:flex-start;
+gap:40px;
+margin-top:40px;
+
+}
+
+/* LEFT CAMERA AREA */
+
+#container{
+position:relative;
+width:640px;
+}
+
+canvas{
+position:absolute;
+top:0;
+left:0;
+}
+
+/* RIGHT TEXT AREA */
+
+.rightPanel{
+
+width:300px;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+
+}
+
+.rightPanel h3{
+margin-top:0;
+}
+
+select{
+
+width:100%;
+padding:8px;
+margin-top:10px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Sign Language Translator</h2>
+
+<div class="main">
+
+<!-- LEFT CAMERA -->
+
+<div id="container">
+
+<video id="camera" width="640" height="480" autoplay style="display:none;"></video>
+
+<canvas id="canvas" width="640" height="480"></canvas>
+
+</div>
+
+<!-- RIGHT TEXT PANEL -->
+
+<div class="rightPanel">
+
+<h3 id="output">Show your hand</h3>
+
+<p id="translatedText">Translation will appear here</p>
+
+<label>Select Language</label>
+
+<select id="languageSelect">
+
+<option value="english">English</option>
+
+<option value="telugu">Telugu</option>
+
+<option value="hindi">Hindi</option>
+
+</select>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="../../modules/handDetection.js"></script>
+</body>
+
+</html>
